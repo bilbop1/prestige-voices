@@ -33,7 +33,11 @@ Or add to `.mcp.json` / Cursor / Windsurf:
 }
 ```
 
-Full MCP tool schema & setup guide: [voicefieldguide.com/mcp](https://voicefieldguide.com/mcp). Migrating off the 19 expiring ElevenLabs Default voices before December 31, 2026? See the [Default Voice Replacement Guide](https://voicefieldguide.com/elevenlabs-default-voices/) and [Codebase / n8n Scanner](https://voicefieldguide.com/tools/default-voice-scanner).
+Full MCP tool schema & setup guide: [voicefieldguide.com/mcp](https://voicefieldguide.com/mcp).
+
+[![Prestige Voices MCP connector](https://glama.ai/mcp/connectors/io.github.bilbop1/prestige-voices/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.bilbop1/prestige-voices)
+
+Browse the live tool definitions, quality score, and test the server online with MCP Inspector on the [Glama MCP directory](https://glama.ai/mcp/connectors/io.github.bilbop1/prestige-voices). Migrating off the 19 expiring ElevenLabs Default voices before December 31, 2026? See the [Default Voice Replacement Guide](https://voicefieldguide.com/elevenlabs-default-voices/) and [Codebase / n8n Scanner](https://voicefieldguide.com/tools/default-voice-scanner).
 
 ## Install
 
