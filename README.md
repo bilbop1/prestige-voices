@@ -12,6 +12,29 @@ Prestige Voices is a collection of fifteen ElevenLabs voices for narration, shor
 
 [Watch the 22-second launch demo](https://github.com/bilbop1/prestige-voices/releases/download/v1.0.1/prestige-voices-launch.mp4). The `/brag` poster, storyboard and share copy are in [`brag-output/`](brag-output/).
 
+## Hosted MCP Server (No API Key Required)
+
+Connect the live Streamable HTTP MCP server directly from Claude Code, Cursor, Windsurf, or any MCP client to shortlist ElevenLabs voice IDs (`match_voices`, `browse_voices`, `get_voice`) with fixed audio previews and zero API key setup:
+
+```bash
+claude mcp add --transport http voice-field-guide https://casting.voicefieldguide.com/mcp
+```
+
+Or add to `.mcp.json` / Cursor / Windsurf:
+
+```json
+{
+  "mcpServers": {
+    "voice-field-guide": {
+      "type": "http",
+      "url": "https://casting.voicefieldguide.com/mcp"
+    }
+  }
+}
+```
+
+Full MCP tool schema & setup guide: [voicefieldguide.com/mcp](https://voicefieldguide.com/mcp). Migrating off the 19 expiring ElevenLabs Default voices before December 31, 2026? See the [Default Voice Replacement Guide](https://voicefieldguide.com/elevenlabs-default-voices/) and [Codebase / n8n Scanner](https://voicefieldguide.com/tools/default-voice-scanner).
+
 ## Install
 
 For Claude Code, Codex, Cursor, OpenCode and other agents supported by the [skills CLI](https://github.com/vercel-labs/skills), run this in your terminal and choose your agent:
